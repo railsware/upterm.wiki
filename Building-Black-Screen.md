@@ -28,3 +28,10 @@ $ HOME=~/.electron-gyp node-gyp rebuild --msvs_version="2013" --target=0.33.3 --
 You can also rebuild the module by running: ``$ npm run recompile``
 
 ## Building
+Actually, the Windows support is not officially supported so there is no build script so to build Black Screen you will need to run by yourself this in the command line:
+```powershell
+$ gulp build
+$ electron-packager . 'Black Screen' --overwrite --platform=win32 --arch=x64 --version='0.33.3' --out='/Applications' --icon='./icon.ico'
+```
+
+**Note:** Where --target is the electron version used by black-screen and where --arch is the architecture of the machine, ia32 or x64.
