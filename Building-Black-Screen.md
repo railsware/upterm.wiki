@@ -21,7 +21,7 @@ You can do that by running the following command in the root folder:
 ```powershell
 $ git clone https://github.com/black-screen/black-screen.git
 $ cd node_modules/ptyw.js
-$ HOME=~/.electron-gyp node-gyp rebuild --msvs_version="2013" --target=0.33.3 --arch=ia32 --dist-url=https://atom.io/download/atom-shell
+$ HOME=~/.electron-gyp node-gyp rebuild --msvs_version="2013" --target=0.33.8 --arch=ia32 --dist-url=https://atom.io/download/atom-shell
 ```
 **Note:** Where --target is the electron version used by black-screen and where --arch is the architecture of the machine, ia32 or x64.
 
@@ -31,7 +31,7 @@ You can also rebuild the module by running: ``$ npm run recompile``
 Actually, the Windows support is not officially supported so there is no build script so to build Black Screen you will need to run by yourself this in the command line:
 ```powershell
 $ gulp build
-$ electron-packager . 'Black Screen' --overwrite --platform=win32 --arch=x64 --version='0.33.3' --out='/Applications' --icon='./icon.ico'
+$ electron-packager . 'Black Screen' --overwrite --platform=win32 --arch=x64 --version='0.33.8' --out='/Applications' --icon='./icon.ico'
 ```
 
 **Note:** Where --target is the electron version used by black-screen and where --arch is the architecture of the machine, ia32 or x64.
