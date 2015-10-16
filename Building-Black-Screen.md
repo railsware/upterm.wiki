@@ -31,7 +31,7 @@ You can also rebuild the module by running: ``$ npm run recompile``
 Actually, the Windows support is not officially supported so there is no build script so to build Black Screen you will need to run by yourself this in the command line:
 ```powershell
 $ gulp build
-$ electron-packager . 'Black Screen' --overwrite --platform=win32 --arch=x64 --version='0.33.8' --out='/Applications' --icon='./icon.ico'
+$ electron-packager . 'Black Screen' --overwrite --platform=win32 --arch=ia32 --version='0.33.8' --out='/Applications' --icon='./icon.ico'
 ```
 
 **Note:** Where --target is the electron version used by black-screen and where --arch is the architecture of the machine, ia32 or x64.
