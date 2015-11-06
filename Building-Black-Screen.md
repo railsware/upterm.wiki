@@ -13,7 +13,7 @@ $ git clone https://github.com/black-screen/black-screen.git
 
 ## Installing deps
 ```powershell
-$ npm install && bower install
+$ npm install
 ```
 
 Also before you can build black-screen you will need to build the module **ptyw.js** with Electron's headers.
