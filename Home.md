@@ -1,4 +1,8 @@
-Welcome to the black-screen wiki!
+# Roadmap
 
-### Development
-- [Building Black Screen](https://github.com/black-screen/black-screen/wiki/Building-Black-Screen)
+## 0.3.0
+
+- Reverse History Search
+- Autoupdates
+- Performance improvements
+  - Optimize finished jobs rendering.
